@@ -1,0 +1,383 @@
+<!DOCTYPE html>
+<html lang="ru">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Автосервис — премиальный сервис для вашего автомобиля</title>
+  <meta name="description" content="Профессиональный автосервис в Москве: ТО, диагностика, кузовной ремонт, шиномонтаж. Онлайн-запись и гарантия на все работы.">
+  <meta property="og:title" content="Автосервис — премиальный сервис">
+  <meta property="og:description" content="ТО, диагностика, ремонт. Запишитесь онлайн.">
+  <meta property="og:image" content="assets/images/hero/hero-main.webp">
+  <link rel="icon" href="assets/favicon.svg" type="image/svg+xml">
+  <script>(function(){var t=localStorage.getItem('autoservice-theme')||'dark';document.documentElement.dataset.theme=t})();</script>
+  <link rel="stylesheet" href="css/variables.css">
+  <link rel="stylesheet" href="css/base.css">
+  <link rel="stylesheet" href="css/layout.css">
+  <link rel="stylesheet" href="css/components.css">
+  <link rel="stylesheet" href="css/pages.css">
+</head>
+<body>
+  <header class="header">
+    <div class="container header__inner">
+      <a href="index.html" class="logo">
+        <svg class="logo__icon" viewBox="0 0 32 32" fill="none" aria-hidden="true"><circle cx="16" cy="16" r="6" stroke="currentColor" stroke-width="2"/><path d="M16 4v4M16 24v4M4 16h4M24 16h4" stroke="currentColor" stroke-width="2" stroke-linecap="round"/></svg>
+        Автосервис
+      </a>
+      <nav class="nav" aria-label="Основная навигация">
+        <a href="index.html" class="nav__link nav__link--active">Главная</a>
+        <a href="services.html" class="nav__link">Услуги</a>
+        <a href="gallery.html" class="nav__link">Галерея</a>
+        <a href="contacts.html" class="nav__link">Контакты</a>
+      </nav>
+      <div class="header__actions">
+        <button type="button" class="btn btn--icon theme-toggle" aria-label="Переключить тему">
+          <svg class="icon-moon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M21 12.79A9 9 0 1111.21 3 7 7 0 0021 12.79z"/></svg>
+          <svg class="icon-sun" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><circle cx="12" cy="12" r="5"/><path d="M12 1v2M12 21v2M4.22 4.22l1.42 1.42M18.36 18.36l1.42 1.42M1 12h2M21 12h2M4.22 19.78l1.42-1.42M18.36 5.64l1.42-1.42"/></svg>
+        </button>
+        <button type="button" class="btn btn--primary" data-open-booking>Записаться</button>
+        <button type="button" class="burger" aria-label="Меню" aria-expanded="false">
+          <span class="burger__lines"><span></span><span></span><span></span></span>
+        </button>
+      </div>
+    </div>
+  </header>
+  <div class="nav-overlay" aria-hidden="true"></div>
+
+  <main>
+    <section class="hero">
+      <div class="hero__bg">
+        <img src="assets/images/hero/hero-main.webp" alt="Современный автосервис" width="1600" height="900">
+      </div>
+      <div class="hero__overlay"></div>
+      <div class="container hero__content">
+        <h1 class="hero__title">Сервис, которому доверяют <span>ваш автомобиль</span></h1>
+        <p class="hero__desc">Премиальное обслуживание, прозрачные цены и гарантия 12 месяцев на все виды работ. Запишитесь онлайн за 2 минуты.</p>
+        <div class="hero__actions">
+          <button type="button" class="btn btn--primary" data-open-booking>Записаться</button>
+          <a href="tel:+74950000000" class="btn btn--secondary">Позвонить</a>
+        </div>
+      </div>
+    </section>
+
+    <section class="section" id="services-preview">
+      <div class="container">
+        <div class="section__header">
+          <span class="section__label">Услуги</span>
+          <h2 class="section__title">Полный спектр работ</h2>
+          <p class="section__desc">От планового ТО до сложного ремонта — используем оригинальные запчасти и современное оборудование.</p>
+        </div>
+        <div class="cards-grid">
+          <article class="card">
+            <img class="card__img" src="assets/images/services/service-01.webp" alt="Техническое обслуживание" width="600" height="375">
+            <div class="card__body">
+              <h3 class="card__title">Техническое обслуживание</h3>
+              <p class="card__text">Регламентные работы по заводу-изготовителю</p>
+              <p class="card__price">от 3 500 ₽</p>
+            </div>
+          </article>
+          <article class="card">
+            <img class="card__img" src="assets/images/services/service-02.webp" alt="Диагностика" width="600" height="375">
+            <div class="card__body">
+              <h3 class="card__title">Компьютерная диагностика</h3>
+              <p class="card__text">Сканирование всех систем за 30 минут</p>
+              <p class="card__price">от 2 000 ₽</p>
+            </div>
+          </article>
+          <article class="card">
+            <img class="card__img" src="assets/images/services/service-03.webp" alt="Кузовной ремонт" width="600" height="375">
+            <div class="card__body">
+              <h3 class="card__title">Кузовной ремонт</h3>
+              <p class="card__text">Покраска, рихтовка, полировка</p>
+              <p class="card__price">от 5 000 ₽</p>
+            </div>
+          </article>
+          <article class="card">
+            <img class="card__img" src="assets/images/services/service-04.webp" alt="Шиномонтаж" width="600" height="375">
+            <div class="card__body">
+              <h3 class="card__title">Шиномонтаж</h3>
+              <p class="card__text">Сезонная смена и балансировка</p>
+              <p class="card__price">от 800 ₽</p>
+            </div>
+          </article>
+        </div>
+        <p style="margin-top:32px;text-align:center">
+          <a href="services.html" class="btn btn--secondary">Все услуги и цены</a>
+        </p>
+      </div>
+    </section>
+
+    <section class="section">
+      <div class="container">
+        <div class="section__header">
+          <span class="section__label">Преимущества</span>
+          <h2 class="section__title">Почему выбирают нас</h2>
+        </div>
+        <div class="benefits-grid">
+          <div class="benefit-card">
+            <svg class="benefit-card__icon" viewBox="0 0 48 48" fill="none" stroke="currentColor" stroke-width="2"><path d="M24 4L6 14v20l18 10 18-10V14L24 4z"/><path d="M18 24l6 6 12-12"/></svg>
+            <h3 class="benefit-card__title">Оригинальные запчасти</h3>
+            <p class="benefit-card__text">Работаем только с проверенными поставщиками и даём документы на все детали.</p>
+          </div>
+          <div class="benefit-card">
+            <svg class="benefit-card__icon" viewBox="0 0 48 48" fill="none" stroke="currentColor" stroke-width="2"><rect x="8" y="12" width="32" height="28" rx="2"/><path d="M16 12V8a8 8 0 0116 0v4"/></svg>
+            <h3 class="benefit-card__title">Гарантия 12 месяцев</h3>
+            <p class="benefit-card__text">На все виды работ и установленные комплектующие — официально в договоре.</p>
+          </div>
+          <div class="benefit-card">
+            <svg class="benefit-card__icon" viewBox="0 0 48 48" fill="none" stroke="currentColor" stroke-width="2"><circle cx="24" cy="24" r="16"/><path d="M24 16v8l6 4"/></svg>
+            <h3 class="benefit-card__title">Диагностика за 30 мин</h3>
+            <p class="benefit-card__text">Точное определение неисправности без лишних затрат и навязанных услуг.</p>
+          </div>
+          <div class="benefit-card">
+            <svg class="benefit-card__icon" viewBox="0 0 48 48" fill="none" stroke="currentColor" stroke-width="2"><path d="M8 20h32M8 28h24"/><rect x="4" y="8" width="40" height="32" rx="4"/></svg>
+            <h3 class="benefit-card__title">Онлайн-запись</h3>
+            <p class="benefit-card__text">Выберите удобное время — подтвердим заявку в течение 15 минут в рабочие часы.</p>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <section class="section">
+      <div class="container">
+        <div class="section__header" style="text-align:center;margin-left:auto;margin-right:auto">
+          <span class="section__label">Отзывы</span>
+          <h2 class="section__title">Что говорят клиенты</h2>
+        </div>
+        <div class="slider reviews-slider">
+          <div class="slider__track">
+            <div class="slider__slide">
+              <blockquote class="slider__card">
+                <div class="slider__stars" aria-hidden="true">★★★★★</div>
+                <p class="slider__text">«Обслуживаю здесь BMW уже третий год. Прозрачные сметы, всегда звонят перед допработами. Рекомендую.»</p>
+                <footer><cite class="slider__author">Алексей М.</cite><br><span class="slider__meta">BMW X5, клиент с 2022</span></footer>
+              </blockquote>
+            </div>
+            <div class="slider__slide">
+              <blockquote class="slider__card">
+                <div class="slider__stars" aria-hidden="true">★★★★★</div>
+                <p class="slider__text">«Быстро сделали развал-схождение и замену масла. Приятный сервис, чистая зона ожидания с Wi‑Fi.»</p>
+                <footer><cite class="slider__author">Марина К.</cite><br><span class="slider__meta">Mercedes C-Class</span></footer>
+              </blockquote>
+            </div>
+            <div class="slider__slide">
+              <blockquote class="slider__card">
+                <div class="slider__stars" aria-hidden="true">★★★★☆</div>
+                <p class="slider__text">«После ДТП восстановили кузов идеально, цвет совпал с заводским. Сроки соблюли, как обещали.»</p>
+                <footer><cite class="slider__author">Дмитрий В.</cite><br><span class="slider__meta">Audi A4</span></footer>
+              </blockquote>
+            </div>
+            <div class="slider__slide">
+              <blockquote class="slider__card">
+                <div class="slider__stars" aria-hidden="true">★★★★★</div>
+                <p class="slider__text">«Записался через сайт вечером — утром уже приняли машину. Удобно и без очередей.»</p>
+                <footer><cite class="slider__author">Игорь С.</cite><br><span class="slider__meta">Toyota Camry</span></footer>
+              </blockquote>
+            </div>
+          </div>
+          <div class="slider__nav">
+            <button type="button" class="btn btn--icon" data-slider-prev aria-label="Предыдущий отзыв">←</button>
+            <div class="slider__dots" role="tablist"></div>
+            <button type="button" class="btn btn--icon" data-slider-next aria-label="Следующий отзыв">→</button>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <section class="section">
+      <div class="container">
+        <div class="section__header">
+          <span class="section__label">FAQ</span>
+          <h2 class="section__title">Частые вопросы</h2>
+        </div>
+        <div class="faq-tabs tabs">
+          <div class="tabs__list" role="tablist">
+            <button type="button" class="tabs__btn is-active" data-tab="tab-service" role="tab">Обслуживание</button>
+            <button type="button" class="tabs__btn" data-tab="tab-warranty" role="tab">Гарантия</button>
+            <button type="button" class="tabs__btn" data-tab="tab-payment" role="tab">Оплата</button>
+          </div>
+          <div id="tab-service" class="tabs__panel is-active" role="tabpanel">
+            <p>Мы обслуживаем автомобили всех марок: от массового сегмента до премиум-класса. Перед началом работ составляем смету и согласовываем её с вами. Среднее время планового ТО — 2–4 часа в зависимости от модели.</p>
+          </div>
+          <div id="tab-warranty" class="tabs__panel" role="tabpanel">
+            <p>На все выполненные работы действует гарантия 12 месяцев. На запчасти — согласно условиям производителя. Гарантийный талон выдаётся при выдаче автомобиля.</p>
+          </div>
+          <div id="tab-payment" class="tabs__panel" role="tabpanel">
+            <p>Принимаем наличные, банковские карты и безналичный расчёт для юридических лиц. Возможна оплата поэтапно при крупном ремонте по согласованию с менеджером.</p>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <section class="section">
+      <div class="container">
+        <div class="section__header">
+          <span class="section__label">Подробнее</span>
+          <h2 class="section__title">Направления работ</h2>
+        </div>
+        <div class="services-accordion accordion">
+          <div class="accordion__item">
+            <button type="button" class="accordion__trigger" aria-expanded="false">
+              Техническое обслуживание
+              <svg class="accordion__icon" viewBox="0 0 20 20" fill="none" stroke="currentColor" stroke-width="2"><path d="M5 8l5 5 5-5"/></svg>
+            </button>
+            <div class="accordion__content"><div class="accordion__body">Замена масла, фильтров, жидкостей, проверка тормозной системы и ходовой части по регламенту производителя.</div></div>
+          </div>
+          <div class="accordion__item">
+            <button type="button" class="accordion__trigger" aria-expanded="false">
+              Диагностика
+              <svg class="accordion__icon" viewBox="0 0 20 20" fill="none" stroke="currentColor" stroke-width="2"><path d="M5 8l5 5 5-5"/></svg>
+            </button>
+            <div class="accordion__content"><div class="accordion__body">Компьютерная диагностика двигателя, АКПП, ABS, подушек безопасности. Расшифровка ошибок и рекомендации по ремонту.</div></div>
+          </div>
+          <div class="accordion__item">
+            <button type="button" class="accordion__trigger" aria-expanded="false">
+              Кузовной ремонт
+              <svg class="accordion__icon" viewBox="0 0 20 20" fill="none" stroke="currentColor" stroke-width="2"><path d="M5 8l5 5 5-5"/></svg>
+            </button>
+            <div class="accordion__content"><div class="accordion__body">Локальная и полная покраска, удаление вмятин без покраски, восстановление геометрии кузова после ДТП.</div></div>
+          </div>
+          <div class="accordion__item">
+            <button type="button" class="accordion__trigger" aria-expanded="false">
+              Шины и диски
+              <svg class="accordion__icon" viewBox="0 0 20 20" fill="none" stroke="currentColor" stroke-width="2"><path d="M5 8l5 5 5-5"/></svg>
+            </button>
+            <div class="accordion__content"><div class="accordion__body">Шиномонтаж, балансировка, развал-схождение на 3D-стенде, ремонт проколов, сезонное хранение шин.</div></div>
+          </div>
+          <div class="accordion__item">
+            <button type="button" class="accordion__trigger" aria-expanded="false">
+              Электрика и электроника
+              <svg class="accordion__icon" viewBox="0 0 20 20" fill="none" stroke="currentColor" stroke-width="2"><path d="M5 8l5 5 5-5"/></svg>
+            </button>
+            <div class="accordion__content"><div class="accordion__body">Ремонт генераторов, стартеров, проводки, установка дополнительного оборудования, прошивка блоков.</div></div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <section class="section">
+      <div class="container">
+        <div class="section__header">
+          <span class="section__label">Контакты</span>
+          <h2 class="section__title">Как нас найти</h2>
+        </div>
+        <div class="contacts-preview">
+          <div class="contacts-preview__item">
+            <h3>Телефон</h3>
+            <p><a href="tel:+74950000000">+7 (495) 000-00-00</a></p>
+          </div>
+          <div class="contacts-preview__item">
+            <h3>Адрес</h3>
+            <p>г. Москва, ул. Автомобильная, 15</p>
+          </div>
+          <div class="contacts-preview__item">
+            <h3>Режим работы</h3>
+            <p>Пн–Сб: 9:00–20:00</p>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <section class="section">
+      <div class="container">
+        <div class="cta-banner">
+          <h2 class="cta-banner__title">Готовы записаться?</h2>
+          <p class="cta-banner__desc">Оставьте заявку — перезвоним и подберём удобное время для визита.</p>
+          <button type="button" class="btn btn--primary" data-open-booking>Записаться онлайн</button>
+        </div>
+      </div>
+    </section>
+  </main>
+
+  <footer class="footer">
+    <div class="container">
+      <div class="footer__grid">
+        <div class="footer__brand">
+          <a href="index.html" class="logo">Автосервис</a>
+          <p>Премиальный автосервис с прозрачными ценами и гарантией на все работы.</p>
+        </div>
+        <div>
+          <h4 class="footer__title">Навигация</h4>
+          <nav class="footer__links">
+            <a href="index.html">Главная</a>
+            <a href="services.html">Услуги</a>
+            <a href="gallery.html">Галерея</a>
+            <a href="contacts.html">Контакты</a>
+          </nav>
+        </div>
+        <div>
+          <h4 class="footer__title">Контакты</h4>
+          <div class="footer__contact-item">
+            <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M22 16.92v3a2 2 0 01-2.18 2 19.79 19.79 0 01-8.63-3.07 19.5 19.5 0 01-6-6 19.79 19.79 0 01-3.07-8.67A2 2 0 014.11 2h3a2 2 0 012 1.72c.127.96.361 1.903.7 2.81a2 2 0 01-.45 2.11L8.09 9.91a16 16 0 006 6l1.27-1.27a2 2 0 012.11-.45c.907.339 1.85.573 2.81.7A2 2 0 0122 16.92z"/></svg>
+            <a href="tel:+74950000000">+7 (495) 000-00-00</a>
+          </div>
+          <div class="footer__contact-item">
+            <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M4 4h16c1.1 0 2 .9 2 2v12c0 1.1-.9 2-2 2H4c-1.1 0-2-.9-2-2V6c0-1.1.9-2 2-2z"/><path d="M22 6l-10 7L2 6"/></svg>
+            <a href="mailto:info@autoservice.ru">info@autoservice.ru</a>
+          </div>
+        </div>
+        <div>
+          <h4 class="footer__title">Режим работы</h4>
+          <p class="footer__contact-item" style="margin:0">Пн–Сб: 9:00–20:00<br>Вс: выходной</p>
+        </div>
+      </div>
+      <div class="footer__bottom">
+        <span>© 2026 Автосервис. Все права защищены.</span>
+        <button type="button" class="btn btn--ghost btn--sm" data-open-booking>Записаться</button>
+      </div>
+    </div>
+  </footer>
+
+  <div id="booking-modal" class="modal" aria-hidden="true" role="dialog" aria-labelledby="booking-modal-title">
+    <div class="modal__backdrop" data-modal-close></div>
+    <div class="modal__dialog">
+      <div class="modal__header">
+        <h2 id="booking-modal-title" class="modal__title">Запись на сервис</h2>
+        <button type="button" class="modal__close" data-modal-close aria-label="Закрыть">×</button>
+      </div>
+      <form class="booking-form" novalidate>
+        <div class="form-group">
+          <label class="form-label form-label--required" for="modal-name">Имя</label>
+          <input class="form-input" type="text" id="modal-name" name="name" required autocomplete="name">
+          <span class="form-error"></span>
+        </div>
+        <div class="form-group">
+          <label class="form-label form-label--required" for="modal-phone">Телефон</label>
+          <input class="form-input" type="tel" id="modal-phone" name="phone" required placeholder="+7 (___) ___-__-__" autocomplete="tel">
+          <span class="form-error"></span>
+        </div>
+        <div class="form-group">
+          <label class="form-label form-label--required" for="modal-service">Услуга</label>
+          <select class="form-select" id="modal-service" name="service" required>
+            <option value="">Выберите услугу</option>
+            <option value="to">Техническое обслуживание</option>
+            <option value="oil">Замена масла</option>
+            <option value="diag">Компьютерная диагностика</option>
+            <option value="alignment">Развал-схождение</option>
+            <option value="body">Кузовной ремонт</option>
+            <option value="tires">Шиномонтаж</option>
+            <option value="engine">Ремонт двигателя</option>
+            <option value="electric">Автоэлектрика</option>
+            <option value="other">Другое</option>
+          </select>
+          <span class="form-error"></span>
+        </div>
+        <div class="form-group">
+          <label class="form-label" for="modal-comment">Комментарий</label>
+          <textarea class="form-textarea" id="modal-comment" name="comment" maxlength="500" placeholder="Марка, модель, желаемая дата…"></textarea>
+        </div>
+        <button type="submit" class="btn btn--primary" style="width:100%">Отправить заявку</button>
+      </form>
+      <div class="form-success"></div>
+    </div>
+  </div>
+
+  <script src="js/storage.js"></script>
+  <script src="js/theme.js"></script>
+  <script src="js/forms.js"></script>
+  <script src="js/modal.js"></script>
+  <script src="js/main.js"></script>
+  <script src="js/slider.js"></script>
+  <script src="js/tabs.js"></script>
+  <script src="js/accordion.js"></script>
+</body>
+</html>

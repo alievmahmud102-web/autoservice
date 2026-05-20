@@ -1,0 +1,168 @@
+<!DOCTYPE html>
+<html lang="ru">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Галерея работ — Автосервис</title>
+  <meta name="description" content="Фото выполненных работ: ремонт, покраска, ТО, шиномонтаж в нашем автосервисе.">
+  <meta property="og:title" content="Галерея — Автосервис">
+  <meta property="og:image" content="assets/images/gallery/work-01.webp">
+  <link rel="icon" href="assets/favicon.svg" type="image/svg+xml">
+  <script>(function(){var t=localStorage.getItem('autoservice-theme')||'dark';document.documentElement.dataset.theme=t})();</script>
+  <link rel="stylesheet" href="css/variables.css">
+  <link rel="stylesheet" href="css/base.css">
+  <link rel="stylesheet" href="css/layout.css">
+  <link rel="stylesheet" href="css/components.css">
+  <link rel="stylesheet" href="css/pages.css">
+</head>
+<body>
+  <header class="header">
+    <div class="container header__inner">
+      <a href="index.html" class="logo">
+        <svg class="logo__icon" viewBox="0 0 32 32" fill="none" aria-hidden="true"><circle cx="16" cy="16" r="6" stroke="currentColor" stroke-width="2"/><path d="M16 4v4M16 24v4M4 16h4M24 16h4" stroke="currentColor" stroke-width="2" stroke-linecap="round"/></svg>
+        Автосервис
+      </a>
+      <nav class="nav" aria-label="Основная навигация">
+        <a href="index.html" class="nav__link">Главная</a>
+        <a href="services.html" class="nav__link">Услуги</a>
+        <a href="gallery.html" class="nav__link nav__link--active">Галерея</a>
+        <a href="contacts.html" class="nav__link">Контакты</a>
+      </nav>
+      <div class="header__actions">
+        <button type="button" class="btn btn--icon theme-toggle" aria-label="Переключить тему">
+          <svg class="icon-moon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M21 12.79A9 9 0 1111.21 3 7 7 0 0021 12.79z"/></svg>
+          <svg class="icon-sun" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><circle cx="12" cy="12" r="5"/><path d="M12 1v2M12 21v2M4.22 4.22l1.42 1.42M18.36 18.36l1.42 1.42M1 12h2M21 12h2M4.22 19.78l1.42-1.42M18.36 5.64l1.42-1.42"/></svg>
+        </button>
+        <button type="button" class="btn btn--primary" data-open-booking>Записаться</button>
+        <button type="button" class="burger" aria-label="Меню" aria-expanded="false">
+          <span class="burger__lines"><span></span><span></span><span></span></span>
+        </button>
+      </div>
+    </div>
+  </header>
+  <div class="nav-overlay" aria-hidden="true"></div>
+
+  <main>
+    <div class="page-hero">
+      <div class="container">
+        <h1 class="page-hero__title">Галерея работ</h1>
+        <p class="page-hero__desc">Реальные проекты нашего сервиса. Нажмите на фото для просмотра в полном размере.</p>
+      </div>
+    </div>
+
+    <section class="section">
+      <div class="container">
+        <div class="gallery-grid">
+          <button type="button" class="gallery-item" data-gallery-index data-full-src="assets/images/gallery/work-01.webp" aria-label="Открыть фото 1">
+            <img src="assets/images/gallery/work-01.webp" alt="Ремонт в сервисе" width="800" height="600" loading="lazy">
+          </button>
+          <button type="button" class="gallery-item" data-gallery-index data-full-src="assets/images/gallery/work-02.webp" aria-label="Открыть фото 2">
+            <img src="assets/images/gallery/work-02.webp" alt="Диагностика автомобиля" width="800" height="600" loading="lazy">
+          </button>
+          <button type="button" class="gallery-item" data-gallery-index data-full-src="assets/images/gallery/work-03.webp" aria-label="Открыть фото 3">
+            <img src="assets/images/gallery/work-03.webp" alt="Салон премиум авто" width="800" height="600" loading="lazy">
+          </button>
+          <button type="button" class="gallery-item" data-gallery-index data-full-src="assets/images/gallery/work-04.webp" aria-label="Открыть фото 4">
+            <img src="assets/images/gallery/work-04.webp" alt="Кузовные работы" width="800" height="600" loading="lazy">
+          </button>
+          <button type="button" class="gallery-item" data-gallery-index data-full-src="assets/images/gallery/work-05.webp" aria-label="Открыть фото 5">
+            <img src="assets/images/gallery/work-05.webp" alt="Шиномонтаж" width="800" height="600" loading="lazy">
+          </button>
+          <button type="button" class="gallery-item" data-gallery-index data-full-src="assets/images/gallery/work-06.webp" aria-label="Открыть фото 6">
+            <img src="assets/images/gallery/work-06.webp" alt="Покраска кузова" width="800" height="600" loading="lazy">
+          </button>
+          <button type="button" class="gallery-item" data-gallery-index data-full-src="assets/images/gallery/work-07.webp" aria-label="Открыть фото 7">
+            <img src="assets/images/gallery/work-07.webp" alt="Спортивный автомобиль" width="800" height="600" loading="lazy">
+          </button>
+          <button type="button" class="gallery-item" data-gallery-index data-full-src="assets/images/gallery/work-08.webp" aria-label="Открыть фото 8">
+            <img src="assets/images/gallery/work-08.webp" alt="Ремонт двигателя" width="800" height="600" loading="lazy">
+          </button>
+          <button type="button" class="gallery-item" data-gallery-index data-full-src="assets/images/gallery/work-09.webp" aria-label="Открыть фото 9">
+            <img src="assets/images/gallery/work-09.webp" alt="Автомастерская" width="800" height="600" loading="lazy">
+          </button>
+          <button type="button" class="gallery-item" data-gallery-index data-full-src="assets/images/gallery/work-10.webp" aria-label="Открыть фото 10">
+            <img src="assets/images/gallery/work-10.webp" alt="Детейлинг" width="800" height="600" loading="lazy">
+          </button>
+          <button type="button" class="gallery-item" data-gallery-index data-full-src="assets/images/gallery/work-11.webp" aria-label="Открыть фото 11">
+            <img src="assets/images/gallery/work-11.webp" alt="Мойка и уход" width="800" height="600" loading="lazy">
+          </button>
+          <button type="button" class="gallery-item" data-gallery-index data-full-src="assets/images/gallery/work-12.webp" aria-label="Открыть фото 12">
+            <img src="assets/images/gallery/work-12.webp" alt="Готовый результат" width="800" height="600" loading="lazy">
+          </button>
+        </div>
+      </div>
+    </section>
+  </main>
+
+  <footer class="footer">
+    <div class="container">
+      <div class="footer__bottom" style="border:none;padding:0">
+        <span>© 2026 Автосервис</span>
+        <button type="button" class="btn btn--ghost btn--sm" data-open-booking>Записаться</button>
+      </div>
+    </div>
+  </footer>
+
+  <div id="lightbox-modal" class="modal" aria-hidden="true" role="dialog" aria-label="Просмотр изображения">
+    <div class="modal__backdrop" data-modal-close></div>
+    <div class="modal__dialog modal__dialog--wide">
+      <div class="lightbox__img-wrap">
+        <button type="button" class="lightbox__nav lightbox__nav--prev" data-lightbox-prev aria-label="Предыдущее">←</button>
+        <img class="lightbox__img" src="" alt="">
+        <button type="button" class="lightbox__nav lightbox__nav--next" data-lightbox-next aria-label="Следующее">→</button>
+      </div>
+      <button type="button" class="modal__close" data-modal-close aria-label="Закрыть" style="position:absolute;top:16px;right:16px;background:var(--surface)">×</button>
+    </div>
+  </div>
+
+  <div id="booking-modal" class="modal" aria-hidden="true" role="dialog">
+    <div class="modal__backdrop" data-modal-close></div>
+    <div class="modal__dialog">
+      <div class="modal__header">
+        <h2 class="modal__title">Запись на сервис</h2>
+        <button type="button" class="modal__close" data-modal-close aria-label="Закрыть">×</button>
+      </div>
+      <form class="booking-form" novalidate>
+        <div class="form-group">
+          <label class="form-label form-label--required" for="modal-name">Имя</label>
+          <input class="form-input" type="text" id="modal-name" name="name" required>
+          <span class="form-error"></span>
+        </div>
+        <div class="form-group">
+          <label class="form-label form-label--required" for="modal-phone">Телефон</label>
+          <input class="form-input" type="tel" id="modal-phone" name="phone" required placeholder="+7 (___) ___-__-__">
+          <span class="form-error"></span>
+        </div>
+        <div class="form-group">
+          <label class="form-label form-label--required" for="modal-service">Услуга</label>
+          <select class="form-select" id="modal-service" name="service" required>
+            <option value="">Выберите услугу</option>
+            <option value="to">Техническое обслуживание</option>
+            <option value="oil">Замена масла</option>
+            <option value="diag">Компьютерная диагностика</option>
+            <option value="alignment">Развал-схождение</option>
+            <option value="body">Кузовной ремонт</option>
+            <option value="tires">Шиномонтаж</option>
+            <option value="engine">Ремонт двигателя</option>
+            <option value="electric">Автоэлектрика</option>
+            <option value="other">Другое</option>
+          </select>
+          <span class="form-error"></span>
+        </div>
+        <div class="form-group">
+          <label class="form-label" for="modal-comment">Комментарий</label>
+          <textarea class="form-textarea" id="modal-comment" name="comment" maxlength="500"></textarea>
+        </div>
+        <button type="submit" class="btn btn--primary" style="width:100%">Отправить</button>
+      </form>
+      <div class="form-success"></div>
+    </div>
+  </div>
+
+  <script src="js/storage.js"></script>
+  <script src="js/theme.js"></script>
+  <script src="js/forms.js"></script>
+  <script src="js/modal.js"></script>
+  <script src="js/main.js"></script>
+</body>
+</html>

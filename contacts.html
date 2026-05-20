@@ -1,0 +1,165 @@
+<!DOCTYPE html>
+<html lang="ru">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Контакты — Автосервис</title>
+  <meta name="description" content="Контакты автосервиса в Москве: адрес, телефон, форма записи и карта проезда.">
+  <meta property="og:title" content="Контакты — Автосервис">
+  <meta property="og:image" content="assets/images/hero/hero-main.webp">
+  <link rel="icon" href="assets/favicon.svg" type="image/svg+xml">
+  <script>(function(){var t=localStorage.getItem('autoservice-theme')||'dark';document.documentElement.dataset.theme=t})();</script>
+  <link rel="stylesheet" href="css/variables.css">
+  <link rel="stylesheet" href="css/base.css">
+  <link rel="stylesheet" href="css/layout.css">
+  <link rel="stylesheet" href="css/components.css">
+  <link rel="stylesheet" href="css/pages.css">
+</head>
+<body>
+  <header class="header">
+    <div class="container header__inner">
+      <a href="index.html" class="logo">
+        <svg class="logo__icon" viewBox="0 0 32 32" fill="none" aria-hidden="true"><circle cx="16" cy="16" r="6" stroke="currentColor" stroke-width="2"/><path d="M16 4v4M16 24v4M4 16h4M24 16h4" stroke="currentColor" stroke-width="2" stroke-linecap="round"/></svg>
+        Автосервис
+      </a>
+      <nav class="nav" aria-label="Основная навигация">
+        <a href="index.html" class="nav__link">Главная</a>
+        <a href="services.html" class="nav__link">Услуги</a>
+        <a href="gallery.html" class="nav__link">Галерея</a>
+        <a href="contacts.html" class="nav__link nav__link--active">Контакты</a>
+      </nav>
+      <div class="header__actions">
+        <button type="button" class="btn btn--icon theme-toggle" aria-label="Переключить тему">
+          <svg class="icon-moon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M21 12.79A9 9 0 1111.21 3 7 7 0 0021 12.79z"/></svg>
+          <svg class="icon-sun" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><circle cx="12" cy="12" r="5"/><path d="M12 1v2M12 21v2M4.22 4.22l1.42 1.42M18.36 18.36l1.42 1.42M1 12h2M21 12h2M4.22 19.78l1.42-1.42M18.36 5.64l1.42-1.42"/></svg>
+        </button>
+        <a href="#contact-form" class="btn btn--primary">Записаться</a>
+        <button type="button" class="burger" aria-label="Меню" aria-expanded="false">
+          <span class="burger__lines"><span></span><span></span><span></span></span>
+        </button>
+      </div>
+    </div>
+  </header>
+  <div class="nav-overlay" aria-hidden="true"></div>
+
+  <main>
+    <div class="page-hero">
+      <div class="container">
+        <h1 class="page-hero__title">Контакты</h1>
+        <p class="page-hero__desc">Свяжитесь с нами или оставьте заявку — перезвоним в течение 15 минут в рабочие часы.</p>
+      </div>
+    </div>
+
+    <section class="section">
+      <div class="container contacts-layout">
+        <div class="contacts-info">
+          <div class="contacts-info__item">
+            <div class="contacts-info__icon">
+              <svg width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M22 16.92v3a2 2 0 01-2.18 2 19.79 19.79 0 01-8.63-3.07 19.5 19.5 0 01-6-6 19.79 19.79 0 01-3.07-8.67A2 2 0 014.11 2h3a2 2 0 012 1.72 12.84 12.84 0 007 7 12.84 12.84 0 007.23 8.01"/></svg>
+            </div>
+            <div>
+              <h3>Телефон</h3>
+              <p><a href="tel:+74950000000">+7 (495) 000-00-00</a></p>
+            </div>
+          </div>
+          <div class="contacts-info__item">
+            <div class="contacts-info__icon">
+              <svg width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M4 4h16c1.1 0 2 .9 2 2v12c0 1.1-.9 2-2 2H4c-1.1 0-2-.9-2-2V6c0-1.1.9-2 2-2z"/><path d="M22 6l-10 7L2 6"/></svg>
+            </div>
+            <div>
+              <h3>Email</h3>
+              <p><a href="mailto:info@autoservice.ru">info@autoservice.ru</a></p>
+            </div>
+          </div>
+          <div class="contacts-info__item">
+            <div class="contacts-info__icon">
+              <svg width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M21 10c0 7-9 13-9 13s-9-6-9-13a9 9 0 0118 0z"/><circle cx="12" cy="10" r="3"/></svg>
+            </div>
+            <div>
+              <h3>Адрес</h3>
+              <p>г. Москва, ул. Автомобильная, д. 15</p>
+            </div>
+          </div>
+          <div class="contacts-info__item">
+            <div class="contacts-info__icon">
+              <svg width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><circle cx="12" cy="12" r="10"/><path d="M12 6v6l4 2"/></svg>
+            </div>
+            <div>
+              <h3>Режим работы</h3>
+              <p>Пн–Сб: 9:00–20:00<br>Воскресенье: выходной</p>
+            </div>
+          </div>
+        </div>
+
+        <div id="booking">
+          <h2 style="font-size:1.5rem;font-weight:700;margin-bottom:24px">Оставить заявку</h2>
+          <form id="contact-form" class="booking-form" novalidate>
+            <div class="form-group">
+              <label class="form-label form-label--required" for="contact-name">Имя</label>
+              <input class="form-input" type="text" id="contact-name" name="name" required autocomplete="name">
+              <span class="form-error"></span>
+            </div>
+            <div class="form-group">
+              <label class="form-label form-label--required" for="contact-phone">Телефон</label>
+              <input class="form-input" type="tel" id="contact-phone" name="phone" required placeholder="+7 (___) ___-__-__" autocomplete="tel">
+              <span class="form-error"></span>
+            </div>
+            <div class="form-group">
+              <label class="form-label form-label--required" for="contact-service">Услуга</label>
+              <select class="form-select" id="contact-service" name="service" required>
+                <option value="">Выберите услугу</option>
+                <option value="to">Техническое обслуживание</option>
+                <option value="oil">Замена масла</option>
+                <option value="diag">Компьютерная диагностика</option>
+                <option value="alignment">Развал-схождение</option>
+                <option value="body">Кузовной ремонт</option>
+                <option value="tires">Шиномонтаж</option>
+                <option value="engine">Ремонт двигателя</option>
+                <option value="electric">Автоэлектрика</option>
+                <option value="other">Другое</option>
+              </select>
+              <span class="form-error"></span>
+            </div>
+            <div class="form-group">
+              <label class="form-label" for="contact-comment">Комментарий</label>
+              <textarea class="form-textarea" id="contact-comment" name="comment" maxlength="500" placeholder="Марка, модель, желаемая дата визита…"></textarea>
+            </div>
+            <button type="submit" class="btn btn--primary">Отправить заявку</button>
+          </form>
+          <div class="form-success" role="status"></div>
+        </div>
+      </div>
+
+      <div class="container map-wrap">
+        <iframe
+          src="https://yandex.ru/map-widget/v1/?ll=37.617635%2C55.755814&z=14&l=map&pt=37.617635%2C55.755814%2Cpm2orgl"
+          title="Карта — Автосервис, Москва"
+          allowfullscreen
+          loading="lazy"
+          referrerpolicy="no-referrer-when-downgrade">
+        </iframe>
+      </div>
+    </section>
+  </main>
+
+  <footer class="footer">
+    <div class="container">
+      <div class="footer__bottom" style="border:none;padding:0">
+        <span>© 2026 Автосервис</span>
+        <a href="tel:+74950000000" class="btn btn--ghost btn--sm">Позвонить</a>
+      </div>
+    </div>
+  </footer>
+
+  <script src="js/storage.js"></script>
+  <script src="js/theme.js"></script>
+  <script src="js/forms.js"></script>
+  <script src="js/main.js"></script>
+  <script>
+    document.addEventListener('DOMContentLoaded', function () {
+      var form = document.getElementById('contact-form');
+      if (form) window.AppForms.initBookingForm(form, { source: 'contacts' });
+    });
+  </script>
+</body>
+</html>

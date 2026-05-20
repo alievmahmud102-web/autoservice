@@ -1,0 +1,129 @@
+<!DOCTYPE html>
+<html lang="ru">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Админка — Автосервис</title>
+  <meta name="description" content="Панель управления заявками автосервиса">
+  <meta name="robots" content="noindex, nofollow">
+  <link rel="icon" href="assets/favicon.svg" type="image/svg+xml">
+  <script>(function(){var t=localStorage.getItem('autoservice-theme')||'dark';document.documentElement.dataset.theme=t})();</script>
+  <link rel="stylesheet" href="css/variables.css">
+  <link rel="stylesheet" href="css/base.css">
+  <link rel="stylesheet" href="css/layout.css">
+  <link rel="stylesheet" href="css/components.css">
+  <link rel="stylesheet" href="css/pages.css">
+</head>
+<body class="page-admin">
+  <header class="header">
+    <div class="container header__inner">
+      <a href="index.html" class="logo">Автосервис — Админ</a>
+      <div class="header__actions">
+        <button type="button" class="btn btn--icon theme-toggle" aria-label="Переключить тему">
+          <svg class="icon-moon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M21 12.79A9 9 0 1111.21 3 7 7 0 0021 12.79z"/></svg>
+          <svg class="icon-sun" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><circle cx="12" cy="12" r="5"/></svg>
+        </button>
+        <a href="index.html" class="btn btn--ghost">На сайт</a>
+      </div>
+    </div>
+  </header>
+
+  <main class="admin-page">
+    <div class="container">
+      <div id="admin-login-panel">
+        <div class="admin-login">
+          <h1 class="admin-login__title">Вход в админку</h1>
+          <p class="admin-login__desc">Демо-доступ. Пароль по умолчанию указан в README.md</p>
+          <form id="admin-login-form">
+            <div class="form-group">
+              <label class="form-label" for="admin-password">Пароль</label>
+              <input class="form-input" type="password" id="admin-password" name="password" required autocomplete="current-password">
+              <span class="form-error"></span>
+            </div>
+            <button type="submit" class="btn btn--primary" style="width:100%">Войти</button>
+          </form>
+        </div>
+      </div>
+
+      <div id="admin-dashboard" class="hidden">
+        <div class="admin-header">
+          <div>
+            <h1 style="font-size:1.75rem;font-weight:700">Заявки клиентов</h1>
+            <p style="color:var(--text-muted);margin-top:8px">Данные из localStorage браузера</p>
+          </div>
+          <button type="button" id="admin-logout" class="btn btn--secondary">Выйти</button>
+        </div>
+
+        <div id="admin-empty" class="admin-empty hidden">
+          <p>Заявок пока нет. Отправьте тестовую форму на странице <a href="contacts.html">Контакты</a>.</p>
+        </div>
+
+        <div class="admin-table-wrap">
+          <table class="admin-table">
+            <thead>
+              <tr>
+                <th>ID</th>
+                <th>Дата</th>
+                <th>Имя</th>
+                <th>Телефон</th>
+                <th>Услуга</th>
+                <th>Комментарий</th>
+                <th>Статус</th>
+                <th>Действия</th>
+              </tr>
+            </thead>
+            <tbody id="admin-tbody"></tbody>
+          </table>
+        </div>
+
+        <div class="admin-add">
+          <h2 class="admin-add__title">Добавить заявку вручную</h2>
+          <form id="admin-add-form">
+            <div style="display:grid;grid-template-columns:repeat(auto-fill,minmax(200px,1fr));gap:16px">
+              <div class="form-group">
+                <label class="form-label form-label--required">Имя</label>
+                <input class="form-input" type="text" name="name" required>
+              </div>
+              <div class="form-group">
+                <label class="form-label form-label--required">Телефон</label>
+                <input class="form-input" type="tel" name="phone" required placeholder="+7 (___) ___-__-__">
+              </div>
+              <div class="form-group">
+                <label class="form-label form-label--required">Услуга</label>
+                <select class="form-select" name="service" required>
+                  <option value="to">Техническое обслуживание</option>
+                  <option value="oil">Замена масла</option>
+                  <option value="diag">Диагностика</option>
+                  <option value="body">Кузовной ремонт</option>
+                  <option value="tires">Шиномонтаж</option>
+                  <option value="engine">Двигатель</option>
+                  <option value="electric">Электрика</option>
+                  <option value="other">Другое</option>
+                </select>
+              </div>
+              <div class="form-group">
+                <label class="form-label">Статус</label>
+                <select class="form-select" name="status">
+                  <option value="new">Новая</option>
+                  <option value="done">Выполнена</option>
+                </select>
+              </div>
+            </div>
+            <div class="form-group">
+              <label class="form-label">Комментарий</label>
+              <textarea class="form-textarea" name="comment" rows="2"></textarea>
+            </div>
+            <button type="submit" class="btn btn--primary">Добавить</button>
+          </form>
+        </div>
+      </div>
+    </div>
+  </main>
+
+  <script src="js/storage.js"></script>
+  <script src="js/theme.js"></script>
+  <script src="js/forms.js"></script>
+  <script src="js/main.js"></script>
+  <script src="js/admin.js"></script>
+</body>
+</html>
